@@ -1,18 +1,25 @@
-TH01 — GIAO DIỆN ỨNG DỤNG GHI CHÚ ĐA MÀN HÌNH
-1. Giới thiệu
+📒 TH01 — GIAO DIỆN ỨNG DỤNG GHI CHÚ ĐA MÀN HÌNH
+📌 1. GIỚI THIỆU
 
-Xây dựng ứng dụng ghi chú đa màn hình bằng React Native. Ứng dụng cho phép người dùng nhập, hiển thị danh sách ghi chú, lựa chọn ghi chú để xem nội dung chi tiết và sử dụng biểu mẫu để tạo ghi chú mới.
+Xây dựng ứng dụng ghi chú đa màn hình bằng React Native.
+
+Ứng dụng cho phép người dùng:
+
+Nhập nội dung ghi chú.
+Hiển thị danh sách ghi chú.
+Lựa chọn ghi chú để xem nội dung chi tiết.
+Sử dụng biểu mẫu để tạo ghi chú mới.
 
 Bài thực hành tập trung vào việc tổ chức các component có khả năng tái sử dụng, xây dựng giao diện thân thiện và triển khai điều hướng giữa các màn hình.
 
-2. Mục tiêu
+🎯 2. MỤC TIÊU
 Làm quen với việc xây dựng giao diện ứng dụng bằng React Native.
 Tổ chức và sử dụng các component tái sử dụng.
 Xây dựng ứng dụng có nhiều màn hình.
 Thực hiện điều hướng giữa các màn hình.
 Quản lý và hiển thị danh sách ghi chú.
 Thiết kế bố cục phù hợp với kích thước màn hình thiết bị di động.
-3. Yêu cầu bài thực hành
+📋 3. YÊU CẦU BÀI THỰC HÀNH
 
 Ứng dụng cần đáp ứng các yêu cầu sau:
 
@@ -23,7 +30,7 @@ Cho phép chọn một ghi chú để xem thông tin chi tiết.
 Có các component tái sử dụng.
 Giao diện được bố trí phù hợp với màn hình điện thoại.
 Dữ liệu được cập nhật khi người dùng thêm ghi chú mới.
-4. Chức năng của ứng dụng
+📱 4. CHỨC NĂNG CỦA ỨNG DỤNG
 4.1. Màn hình danh sách ghi chú (Note List Screen)
 Hiển thị danh sách các ghi chú.
 Mỗi ghi chú hiển thị tiêu đề và nội dung tóm tắt.
@@ -41,18 +48,16 @@ Cung cấp ô nhập nội dung ghi chú.
 Có nút lưu ghi chú.
 Kiểm tra dữ liệu nhập trước khi lưu.
 Sau khi lưu, ghi chú mới được cập nhật vào danh sách.
-5. Công nghệ sử dụng
+🛠️ 5. CÔNG NGHỆ SỬ DỤNG
 Công nghệ	Mục đích
 React Native	Xây dựng giao diện ứng dụng di động
 JavaScript	Xử lý logic chương trình
-React Components	Xây dựng các component tái sử dụng
+React Components	Xây dựng component tái sử dụng
 React Navigation	Điều hướng giữa các màn hình
 React Hooks	Quản lý trạng thái ứng dụng
 Expo	Hỗ trợ phát triển và chạy ứng dụng
-
 Lưu ý: Danh sách công nghệ cần được điều chỉnh theo đúng các thư viện thực tế được sử dụng trong dự án.
-
-6. Cấu trúc thư mục dự án
+📂 6. CẤU TRÚC THƯ MỤC DỰ ÁN
 text
 TH01/
 │
@@ -63,6 +68,7 @@ TH01/
 │       └── add-note.png
 │
 ├── src/
+│   │
 │   ├── components/
 │   │   ├── NoteItem.js
 │   │   └── CustomButton.js
@@ -79,7 +85,7 @@ TH01/
 ├── package.json
 └── README.md
 
-7. Component tái sử dụng
+🧩 7. COMPONENT TÁI SỬ DỤNG
 
 Ứng dụng được tổ chức thành các component riêng biệt nhằm hạn chế việc lặp lại mã nguồn, dễ dàng bảo trì và mở rộng.
 
@@ -88,9 +94,13 @@ NoteItem	Hiển thị thông tin một ghi chú trong danh sách
 CustomButton	Nút bấm dùng chung trong ứng dụng
 AppNavigator	Quản lý điều hướng giữa các màn hình
 
-Việc phân chia component giúp mã nguồn rõ ràng, dễ quản lý và thuận tiện khi phát triển thêm chức năng.
+Lợi ích:
 
-8. Hướng dẫn cài đặt và chạy ứng dụng
+Giảm trùng lặp mã nguồn.
+Dễ dàng quản lý và chỉnh sửa.
+Tăng khả năng tái sử dụng.
+Thuận tiện mở rộng ứng dụng.
+🚀 8. HƯỚNG DẪN CÀI ĐẶT VÀ CHẠY ỨNG DỤNG
 Bước 1: Clone repository
 bash
 git clone <GITHUB_REPOSITORY_URL>
@@ -105,11 +115,13 @@ npm install
 
 Bước 4: Cài đặt thư viện điều hướng
 
-Nếu dự án sử dụng React Navigation và chưa cài đặt các thư viện cần thiết:
+Nếu dự án sử dụng React Navigation và chưa cài đặt:
 
 bash
 npm install @react-navigation/native
+
 npm install @react-navigation/native-stack
+
 npx expo install react-native-screens react-native-safe-area-context
 
 Bước 5: Khởi chạy ứng dụng
@@ -119,21 +131,22 @@ npx expo start
 
 Sau khi khởi chạy:
 
-Sử dụng ứng dụng Expo Go trên điện thoại để quét mã QR hiển thị trong terminal hoặc trình duyệt.
+Sử dụng Expo Go trên điện thoại để quét mã QR.
 Hoặc chạy ứng dụng trên trình giả lập Android/iOS.
-9. Kết quả thực hiện
+✅ 9. KẾT QUẢ THỰC HIỆN
 
 Ứng dụng sau khi hoàn thành cần có tối thiểu 3 màn hình chính:
 
-Màn hình danh sách ghi chú: Hiển thị các ghi chú đã tạo.
-Màn hình chi tiết ghi chú: Hiển thị nội dung đầy đủ của ghi chú được chọn.
-Màn hình thêm ghi chú: Cho phép nhập và lưu ghi chú mới.
+STT	Màn hình	Chức năng
+1	Note List Screen	Hiển thị danh sách ghi chú
+2	Note Detail Screen	Hiển thị nội dung chi tiết
+3	Add Note Screen	Nhập và lưu ghi chú mới
 
 Các màn hình có thể điều hướng qua lại. Dữ liệu ghi chú được nhập, truyền và hiển thị đúng theo yêu cầu bài thực hành.
 
-10. Hình ảnh minh chứng
+🖼️ 10. HÌNH ẢNH MINH CHỨNG
 
-Bổ sung ảnh chụp màn hình ứng dụng sau khi chạy thành công vào thư mục assets/images/.
+Các ảnh chụp màn hình ứng dụng được lưu trong thư mục assets/images/.
 
 10.1. Màn hình danh sách ghi chú
 
@@ -147,21 +160,19 @@ Bổ sung ảnh chụp màn hình ứng dụng sau khi chạy thành công vào 
 
 !Màn hình thêm ghi chú
 
-Lưu ý: Thay thế các ảnh minh họa bằng ảnh chụp thực tế từ ứng dụng của bạn.
+🔗 11. LINK GITHUB VÀ MÃ QR
 
-11. Link GitHub và mã QR
+GitHub Repository:
 
-GitHub Repository: [Dán liên kết GitHub của dự án tại đây]
+Truy cập mã nguồn dự án TH01
 
-Mã QR truy cập repository
+Mã QR truy cập GitHub
 
-Sau khi tạo repository trên GitHub, tạo mã QR từ đường dẫn repository và lưu ảnh vào thư mục assets/images/ với tên github-qr.png.
+!QR Code GitHub
 
-!Mã QR GitHub
+Quét mã QR để truy cập repository và xem mã nguồn dự án.
 
-Người xem có thể quét mã QR để truy cập repository và xem mã nguồn dự án.
-
-12. Kết luận
+🎓 12. KẾT LUẬN
 
 Thông qua bài thực hành TH01, sinh viên có cơ hội làm quen với việc xây dựng ứng dụng đa màn hình bằng React Native.
 
@@ -172,10 +183,10 @@ Xây dựng và tái sử dụng component.
 Nhập, quản lý và hiển thị dữ liệu ghi chú.
 Truyền dữ liệu giữa các màn hình.
 Thiết kế giao diện phù hợp với thiết bị di động.
-
-Thông tin bài thực hành:
-
-Tên bài: TH01 – Giao diện ứng dụng ghi chú đa màn hình.
-Công nghệ: React Native.
-Ngôn ngữ: JavaScript.
-Trạng thái: Hoàn thành sau khi triển khai đầy đủ chức năng và bổ sung hình ảnh minh chứng.
+📌 THÔNG TIN BÀI THỰC HÀNH
+Nội dung	Thông tin
+Tên bài	TH01 – Giao diện ứng dụng ghi chú đa màn hình
+Công nghệ	React Native
+Ngôn ngữ	JavaScript
+Nền tảng	Android / iOS
+Trạng thái	Hoàn thành sau khi đáp ứng đầy đủ yêu cầu
