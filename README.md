@@ -1,4 +1,6 @@
 📒 TH01 — GIAO DIỆN ỨNG DỤNG GHI CHÚ ĐA MÀN HÌNH
+
+
 📌 1. GIỚI THIỆU
 
 Xây dựng ứng dụng ghi chú đa màn hình bằng React Native.
@@ -19,6 +21,8 @@ Xây dựng ứng dụng có nhiều màn hình.
 Thực hiện điều hướng giữa các màn hình.
 Quản lý và hiển thị danh sách ghi chú.
 Thiết kế bố cục phù hợp với kích thước màn hình thiết bị di động.
+
+
 📋 3. YÊU CẦU BÀI THỰC HÀNH
 
 Ứng dụng cần đáp ứng các yêu cầu sau:
@@ -30,6 +34,8 @@ Cho phép chọn một ghi chú để xem thông tin chi tiết.
 Có các component tái sử dụng.
 Giao diện được bố trí phù hợp với màn hình điện thoại.
 Dữ liệu được cập nhật khi người dùng thêm ghi chú mới.
+
+
 📱 4. CHỨC NĂNG CỦA ỨNG DỤNG
 4.1. Màn hình danh sách ghi chú (Note List Screen)
 Hiển thị danh sách các ghi chú.
@@ -48,6 +54,8 @@ Cung cấp ô nhập nội dung ghi chú.
 Có nút lưu ghi chú.
 Kiểm tra dữ liệu nhập trước khi lưu.
 Sau khi lưu, ghi chú mới được cập nhật vào danh sách.
+
+
 🛠️ 5. CÔNG NGHỆ SỬ DỤNG
 Công nghệ	Mục đích
 React Native	Xây dựng giao diện ứng dụng di động
@@ -57,6 +65,8 @@ React Navigation	Điều hướng giữa các màn hình
 React Hooks	Quản lý trạng thái ứng dụng
 Expo	Hỗ trợ phát triển và chạy ứng dụng
 Lưu ý: Danh sách công nghệ cần được điều chỉnh theo đúng các thư viện thực tế được sử dụng trong dự án.
+
+
 📂 6. CẤU TRÚC THƯ MỤC DỰ ÁN
 text
 TH01/
@@ -85,6 +95,7 @@ TH01/
 ├── package.json
 └── README.md
 
+
 🧩 7. COMPONENT TÁI SỬ DỤNG
 
 Ứng dụng được tổ chức thành các component riêng biệt nhằm hạn chế việc lặp lại mã nguồn, dễ dàng bảo trì và mở rộng.
@@ -100,6 +111,8 @@ Giảm trùng lặp mã nguồn.
 Dễ dàng quản lý và chỉnh sửa.
 Tăng khả năng tái sử dụng.
 Thuận tiện mở rộng ứng dụng.
+
+
 🚀 8. HƯỚNG DẪN CÀI ĐẶT VÀ CHẠY ỨNG DỤNG
 Bước 1: Clone repository
 bash
@@ -133,6 +146,8 @@ Sau khi khởi chạy:
 
 Sử dụng Expo Go trên điện thoại để quét mã QR.
 Hoặc chạy ứng dụng trên trình giả lập Android/iOS.
+
+
 ✅ 9. KẾT QUẢ THỰC HIỆN
 
 Ứng dụng sau khi hoàn thành cần có tối thiểu 3 màn hình chính:
