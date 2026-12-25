@@ -14,6 +14,10 @@ Sử dụng biểu mẫu để tạo ghi chú mới.
 
 Bài thực hành tập trung vào việc tổ chức các component có khả năng tái sử dụng, xây dựng giao diện thân thiện và triển khai điều hướng giữa các màn hình.
 
+
+1.1 Link expo: https://snack.expo.dev/@thanhphuc79/th01-notes
+
+
 🎯 2. MỤC TIÊU
 Làm quen với việc xây dựng giao diện ứng dụng bằng React Native.
 Tổ chức và sử dụng các component tái sử dụng.
