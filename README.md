@@ -57,6 +57,7 @@ Sau khi lưu, ghi chú mới được cập nhật vào danh sách.
 
 
 🛠️ 5. CÔNG NGHỆ SỬ DỤNG
+
 Công nghệ	Mục đích
 React Native	Xây dựng giao diện ứng dụng di động
 JavaScript	Xử lý logic chương trình
@@ -68,32 +69,9 @@ Lưu ý: Danh sách công nghệ cần được điều chỉnh theo đúng các
 
 
 📂 6. CẤU TRÚC THƯ MỤC DỰ ÁN
-text
-TH01/
-│
-├── assets/
-│   └── images/
-│       ├── note-list.png
-│       ├── note-detail.png
-│       └── add-note.png
-│
-├── src/
-│   │
-│   ├── components/
-│   │   ├── NoteItem.js
-│   │   └── CustomButton.js
-│   │
-│   ├── screens/
-│   │   ├── NoteListScreen.js
-│   │   ├── NoteDetailScreen.js
-│   │   └── AddNoteScreen.js
-│   │
-│   └── navigation/
-│       └── AppNavigator.js
-│
-├── App.js
-├── package.json
-└── README.md
+
+<img width="305" height="483" alt="image" src="https://github.com/user-attachments/assets/18f96a07-c65a-4c3a-9e11-f14d7f2a4951" />
+
 
 
 🧩 7. COMPONENT TÁI SỬ DỤNG
@@ -147,6 +125,8 @@ Sau khi khởi chạy:
 Sử dụng Expo Go trên điện thoại để quét mã QR.
 Hoặc chạy ứng dụng trên trình giả lập Android/iOS.
 
+<img width="403" height="373" alt="image" src="https://github.com/user-attachments/assets/3ea0fa7f-9fab-49dc-9552-b66310335a53" />
+
 
 ✅ 9. KẾT QUẢ THỰC HIỆN
 
@@ -161,33 +141,32 @@ Các màn hình có thể điều hướng qua lại. Dữ liệu ghi chú đư�
 
 🖼️ 10. HÌNH ẢNH MINH CHỨNG
 
-Các ảnh chụp màn hình ứng dụng được lưu trong thư mục assets/images/.
-
 10.1. Màn hình danh sách ghi chú
 
-!Màn hình danh sách ghi chú
+<img width="1597" height="768" alt="image" src="https://github.com/user-attachments/assets/66bfc569-b991-463f-ba67-9ac451c481ff" />
+
 
 10.2. Màn hình chi tiết ghi chú
 
-!Màn hình chi tiết ghi chú
+<img width="1598" height="768" alt="image" src="https://github.com/user-attachments/assets/1c089061-ea23-4843-8559-43f47d860258" />
+
 
 10.3. Màn hình thêm ghi chú
 
-!Màn hình thêm ghi chú
+<img width="1600" height="778" alt="image" src="https://github.com/user-attachments/assets/553ffaa9-cb03-4d7b-b8db-355dbac6ee9c" />
 
-🔗 11. LINK GITHUB VÀ MÃ QR
+10.4.Màn hình chỉnh sửa và xóa
 
-GitHub Repository:
+<img width="1586" height="820" alt="image" src="https://github.com/user-attachments/assets/de47e3e0-8ba2-4dac-abe3-739e1e98d0dc" />
 
-Truy cập mã nguồn dự án TH01
+ Giao diện trên điện thoại:
 
-Mã QR truy cập GitHub
+<img width="870" height="1885" alt="image" src="https://github.com/user-attachments/assets/4307d47f-4689-43b4-9ae1-e81bd80c95b5" />
 
-!QR Code GitHub
+<img width="870" height="1885" alt="image" src="https://github.com/user-attachments/assets/7d275ea6-fc17-45e5-84de-427a316f47e9" />
 
-Quét mã QR để truy cập repository và xem mã nguồn dự án.
 
-🎓 12. KẾT LUẬN
+🎓 10. KẾT LUẬN
 
 Thông qua bài thực hành TH01, sinh viên có cơ hội làm quen với việc xây dựng ứng dụng đa màn hình bằng React Native.
 
